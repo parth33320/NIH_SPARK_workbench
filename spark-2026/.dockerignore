@@ -1,0 +1,15 @@
+**/__pycache__
+**/*.pyc
+.git
+.pytest_cache
+
+# One weight format per model ships in the image (model.safetensors). scripts/stage_models.py already copies only that,
+# these patterns are a second guard in case raw downloads are copied into ./models by hand.
+models/**/pytorch_model.bin
+models/**/tf_model.h5
+models/**/flax_model.msgpack
+models/**/*.onnx
+models/**/*.ot
+models/**/openvino
+models/**/onnx
+models/**/.cache

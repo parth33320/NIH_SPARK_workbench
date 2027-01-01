@@ -1,0 +1,5 @@
+{
+  "name": "NIH SPARK 2026 Workbench",
+  "description": "Node.js web migration of the NIH SPARK offline pipeline (dbGaP Task 67 variable normalization, Task 100 cohort feasibility, PubMed/PMC Task 166 provenance retrieval, and Task 199 grounded synthesis) with strict submission schema validation and evaluation metrics.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,34 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.DS_Store
+
+# prebuilt indexes (built with scripts/build_indexes.py)
+spark-2026/index/
+spark-2026/models/
+models/
+
+# Licensed terminology downloads (SNOMED CT, LOINC, RxNorm, UMLS): NEVER commit. Only the derived vocab.sqlite is used, and it lives in the ignored index/ folder.
+spark-2026/vocab_src/
+vocab_src/
+sct2_*.txt
+der2_*.txt
+Loinc*.csv
+LoincTable*/
+RXNCONSO.RRF
+RXN*.RRF
+MRCONSO.RRF*
+MRSTY.RRF*
+MRREL.RRF*
+MR*.RRF
+SnomedCT_*/
+*Snomed*RF2*.zip
+umls-*.zip
+rxnorm_*.zip
+Loinc_*.zip
+vocab.sqlite
+vocab.sqlite.building
+# Hand-annotation exports of real dbGaP variables (scripts/export_task1_annotation.py): local working files, never committed.
+spark-2026/annotation/
